@@ -1,0 +1,8 @@
+*.o
+*.a
+example
+run_tests
+*.json
+!examples/*.json
+.DS_Store
+.vscode/

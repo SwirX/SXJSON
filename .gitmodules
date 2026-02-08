@@ -1,0 +1,6 @@
+[submodule "lib/sxlist"]
+	path = lib/sxlist
+	url = https://github.com/SwirX/SXList
+[submodule "lib/sxfs"]
+	path = lib/sxfs
+	url = https://github.com/SwirX/SXFS
